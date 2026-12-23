@@ -1,0 +1,14 @@
+{
+  "name": "vaultpay-financial-core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nexus Corporate Services - VaultPay Financial Core (Fullstack Track A + Track B)",
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "test:security": "npm --prefix backend test",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}
